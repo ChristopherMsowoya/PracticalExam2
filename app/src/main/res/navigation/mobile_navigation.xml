@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.practicalexam.ui.burgers.BurgersFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_burgers" />
+
+    <fragment
+        android:id="@+id/nav_gallery"
+        android:name="com.example.practicalexam.ui.gallery.GalleryFragment"
+        android:label="Gallery"
+        tools:layout="@layout/fragment_gallery" />
+
+    <fragment
+        android:id="@+id/nav_slideshow"
+        android:name="com.example.practicalexam.ui.slideshow.SlideshowFragment"
+        android:label="Slideshow"
+        tools:layout="@layout/fragment_slideshow" />
+
+    <fragment
+        android:id="@+id/nav_orders"
+        android:name="com.example.practicalexam.ui.home.HomeFragment"
+        android:label="Orders"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/nav_favorites"
+        android:name="com.example.practicalexam.ui.gallery.GalleryFragment"
+        android:label="Favorites"
+        tools:layout="@layout/fragment_gallery" />
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.example.practicalexam.ui.slideshow.SlideshowFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_slideshow" />
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.practicalexam.ui.home.HomeFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/nav_about"
+        android:name="com.example.practicalexam.ui.home.HomeFragment"
+        android:label="About"
+        tools:layout="@layout/fragment_home" />
+</navigation>
